@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Undral Byambadalai</title>
+<meta name="description" content="Undral Byambadalai — Senior Lecturer (Assistant Professor), Department of Economics, National University of Mongolia. Research on econometrics, machine learning and economics.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 26 C10 26 12 8 30 6' fill='none' stroke='%232F4B8F' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="index.html">Undral Byambadalai</a>
+    <div class="nav-group">
+      <nav class="tabs" aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="research.html">Research</a>
+        <a href="teaching.html">Teaching</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="shell">
+
+  <section class="hero">
+    <img class="avatar" src="img/avatar.jpg" alt="Portrait of Undral Byambadalai">
+    <div>
+      <h1>Undral Byambadalai</h1>
+      <p class="role">Senior Lecturer (Assistant Professor), <a href="https://dep.num.edu.mn/econ/">Department of Economics</a>, <a href="https://portal.num.edu.mn/en">National University of Mongolia</a></p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="lede">
+      <p>I am a senior lecturer (assistant professor) in the <a href="https://dep.num.edu.mn/econ/">Department of Economics</a> at the <a href="https://portal.num.edu.mn/en">National University of Mongolia</a> and a research fellow at <a href="http://ei.num.edu.mn/">The Economic Institute of the National University of Mongolia</a>. I am also a research affiliate at <a href="https://cyberagent.ai/ailab/research/">AI Lab, CyberAgent, Inc</a> in Tokyo, Japan.</p>
+      <p>My research interests lie at the intersection of econometrics, machine learning and economics.</p>
+      <p>Previously, I was a research scientist at <a href="https://cyberagent.ai/ailab/research/">AI Lab, CyberAgent, Inc</a>. Prior to that, I was a postdoctoral fellow at the <a href="https://www.gsb.stanford.edu/faculty-research/centers-initiatives/sil">Golub Capital Social Impact Lab</a> led by <a href="https://athey.people.stanford.edu">Susan Athey</a> at <a href="https://www.gsb.stanford.edu">Stanford Graduate School of Business</a>. I received a PhD in Economics from <a href="https://www.bu.edu/econ/">Boston University</a>, where my main advisor was <a href="http://people.bu.edu/hkaido/">Hiroaki Kaido</a>. My other advisors were <a href="https://sites.bu.edu/ivanf/">Iván Fernández-Val</a>, <a href="https://people.bu.edu/ma/">Ching-to Albert Ma</a> and <a href="http://jjforneron.com">Jean-Jacques Forneron</a>.</p>
+    </div>
+
+    <div class="link-row">
+      <a class="pill accent" href="docs/Byambadalai_CV.pdf">Curriculum Vitae</a>
+      <a class="pill" href="mailto:undral_b@num.edu.mn">undral_b@num.edu.mn</a>
+      <a class="pill" href="mailto:undral21@gmail.com">undral21@gmail.com</a>
+      <a class="pill" href="https://scholar.google.com/citations?user=Y1ghEW4AAAAJ&hl=en&oi=ao">Google Scholar</a>
+      <a class="pill" href="https://www.linkedin.com/in/undralbyambadalai/">LinkedIn</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Software</h2>
+    <div class="paper-list">
+      <div class="paper" style="border-top:none; padding-top:0;">
+        <p class="paper-title">dte-adj — Distributional Treatment Effects and Regression Adjustment</p>
+        <p class="paper-authors">A Python package for estimating distributional treatment effects with regression adjustment.</p>
+        <div class="paper-links">
+          <a class="tag" href="https://pypi.org/project/dte-adj/">PyPI</a>
+          <a class="tag" href="https://github.com/CyberAgentAILab/python-dte-adjustment">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="shell">&copy; 2026 Undral Byambadalai. Built with plain HTML &amp; CSS, hosted on GitHub Pages.</div>
+</footer>
+
+<script>
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  var root = document.documentElement;
+  function current(){
+    var t = root.getAttribute('data-theme');
+    if(t) return t;
+    return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  btn.addEventListener('click', function(){
+    var next = current() === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try{ localStorage.setItem('theme', next); }catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
