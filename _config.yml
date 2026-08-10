@@ -1,7 +1,0 @@
-title: "Undral Byambadalai"
-logo: /img/avatar.jpg
-description: Research Scientist, CyberAgent AI Lab
-remote_theme: pages-themes/minimal@v0.2.0
-plugins:
-- jekyll-remote-theme
-# google_analytics:
